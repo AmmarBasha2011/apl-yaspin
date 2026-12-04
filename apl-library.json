@@ -1,0 +1,20 @@
+{
+  "name": "yaspin",
+  "package": "yaspin",
+  "version": "1.0.0",
+  "title": "مكتبة yaspin — مكتبة yaspin للغة APL للغة APL",
+  "description": "مكتبة yaspin للغة APL. كلمات عربية للغة APL تلف حزمة yaspin.",
+  "entry": "yaspin_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "yaspin"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "yaspin"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-yaspin"
+}
